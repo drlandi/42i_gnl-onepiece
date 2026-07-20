@@ -1,0 +1,7 @@
+First line with a newline.
+Second line without a newline at the very end... 
+(this one ends abruptly)
+Line with spaces and tabs	that might confuse simple scanners.
+Next is an empty line:
+
+End of file.
